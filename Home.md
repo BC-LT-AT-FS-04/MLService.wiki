@@ -3,7 +3,7 @@ This service allows users to recognize objects in an image, perform facial recog
 
 # 📄 Table of Contents
 
-* [Purpuse](https://github.com/BC-LT-AT-FS-04/MLService/wiki/Purpuse) - What does this project do? What problem does it solve?
+* [Porpuse](https://github.com/BC-LT-AT-FS-04/MLService/wiki/Purpuse) - What does this project do? What problem does it solve?
 
 * [Stack](https://github.com/BC-LT-AT-FS-04/MLService/wiki/Stack) - The technologies and tools used in this project.
 
